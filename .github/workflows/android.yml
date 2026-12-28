@@ -34,11 +34,6 @@ jobs:
           gradle-version: '8.7'
 
       - name: Build Debug APK
-        env:
-          http_proxy: ""
-          https_proxy: ""
-          HTTP_PROXY: ""
-          HTTPS_PROXY: ""
         run: gradle assembleDebug --no-daemon --stacktrace
 
       - name: Upload APK
